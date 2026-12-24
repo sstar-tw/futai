@@ -10,8 +10,10 @@
 body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;color:#0d4f4a;background:linear-gradient(180deg,#0b6e63 0%,#0e8577 45%,#35b5a3 100%);min-height:100svh}
 .wrap{max-width:480px;margin:0 auto;padding:22px 18px 40px}
 .brand{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;border-radius:999px;padding:10px 22px;width:fit-content;margin:0 auto;font-weight:800;font-size:22px;letter-spacing:3px;color:#0e8577;box-shadow:0 8px 22px rgba(0,60,55,.3);text-decoration:none}
-.logo{position:relative;font-size:30px;line-height:1}
-.logo .heart{position:absolute;top:-7px;right:-11px;font-size:15px}
+.logoImg{display:inline-block;background:url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIQAAACOCAMAAADHAVDzAAAB/lBMVEUAAADE7Pxyu9Xvja+56vr9/v7J8v3skbDn+v1ywNi88f6Kxdio2u2Z1Of1/P2Dus7y+/7tuMqRzOHs+f3ak6vr+f3v/P7u+/7R/v+0///91+b2xtfmpLr55/N/////1dX55vDZjabvqsL36PX86PQA///Z6vT45u796PIAAP/d8/r/v7//1vv73Oj6y8v72+n95u/95u2/v//a7Pf0ytmmzNz/AAD/qqr62eTZ2dnf9///qv/vyNT1091/f/95rcN5sr53w+Cqqqq/v7/dpLfMzP/X1//E3eTc6fba6/j/f3//f//xu83/v///zP9yrLpzv+Cqqv+gz+Or197MzMzF1uTX7/XX7/rf8vj/AP//mcz/qtTjtL7lssPhsMHuxtTtwtL/z+H22OX/2OP/3+wAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACeOAk4AAAAgHRSTlMA/v7+/gX+/vr+//7+/i/+T/v/sPzQbo8GA/X7/vECBs/7/hGtASotjQHKBAi2BdNPdgQZ1PoBA48HKAON+AL7+f8DBP8FBvFNhAICqwQF/f8D//4FTKPRUAEFBv+W0V+y/zxdYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAG+DOGMAAAvYSURBVHja7Vxne+K4FpZBEq4YG5tOGmSTm02mz5Ypd/vdvrf3Xv7/b7jnSHLBVQT85MtoJiEYx3p9ynuK5BDybrwbDzsYOz09vb397gEhvP4pBfOQkphcv3nz0fWUgUgeRBHvE/L0LFgGQbB8+3j7UMIYrlcX/f5gMICv5V3nGND6TtmuQbIny9WgL0HA9+Bfo02XCD5g6cQpkFPydB0NMhD96Ms1684u8MKj7d3ddptzA0b+swAt9IUqBIjB+eqH7uRA2JN1IMf6f2xDXguZDBcrMXUKAl6D7eZ91hGG7fJLNc0qWIw3UhbrQKoiVQe+W1x34iJwy2dBlN5rFC3PNqj6YRDJQwKE+rgffAS2cvxxS54uouROheaDx7cw090qfzCBEbzpAsSH5InAMMimi4IFI7f/WA2kMlIUCOTi7+yvXRjEY3nLqUJgBIvh3UXOIjMUg+Xw+EbByGZxroxP3iv+jy7Wy8EgByETxWLUhWVeB4oNlDeK+c4vLjJr3HlZdgJiEam5+zu3nTrmjjz6Fz+wv3TgHRAeSiCEmQ6ksSYikj+Bi952ACIYFBGUR6qZ8+W2E7LSAJGZ6ODF8HPWAV8GrXJINTTor16Qj7sIHW9XOdtvBIEEssVs67jjhAwTrtKRBYDoJIAO2ZOgRQoZdUerxx3lNEwSRatn9DHAHsrZczaDfyUIjyCRPG9ykIw4o+Cf5L4WAVPDmKdJZCmdWFyc64CIIogbP97D/3JTjnCot5e5T8AuXqyien1kIIK7ffNcNp8/U7XDGEds4ojH40lyxjP2hbjkx+T63+0gIJV4kSblmiKYKUk8H5uGaXJucgMH5/hqTp+re5rNxWmPg6g/qCOLLMndyyrx3CEIH24d5jUKg4thxqPffzMk5BcisTlbluJlQRiD1YJ8v4cU5oRNJ19zRKAG5ZRSF74UCvHddOnXkyH5NWD4jo1lCBnUMna0uNY3CDxxcsNd/1OHcpidw8SU2tTxfd/xaE4irt/zqbuFX2Affg+yiPqDHXHkXwfR8hrSUU0ymBE24a7Xw+FQGweAAAziSM9DYSgkL+GMnu8aYwYcAhoJVqXQmSWfkEc8YpqMAJ54Yzg+TGfhnCHCoCiInho0lQXKBo/4L40Jugi5Wq4qQQhtLEaayoCzRhMJIUHhOy4FnShJWFbPtRPzpKHACsd8+u0I69+rxUWuAMkkgW2B/2py5Ql5NX7p+r3c8IVSOMzoKFiurYyT2q6CCv9dF3TyI7laL6N8kp8GruCO6OoCjKFXMRyY1qZWCQQcslK0Lp8+wsL47SoPQ+V0F+uhnkGcEBLzT1HixQETGDSB5yraADuxnQQEvjhGPL0CfZ79bZct4N1qrRk85wQEQVHFlrpuCgdBJDJC3STMYXu7WNFNHhGsTKNcUgljcYXHNTDMWWxyr6CH0PPCMETTpOquQ3RQyVVwVMJN0H7i3kBhg/2ZYHCeVTzR+lrPKEGbwI80LNiCzYXYwS2pn5qHIHLEwd3UiaTnfILOik2B7XKlEh1MIq4Y+0ALw/MRp7tmafU8KXkEwZXTuDxHmTxUvpHDbUwYew0XfBFE55Ktl2eXWgbBLoexieyzqw0JglLPciBwOI7gjJSqhIrKRsynBG+cbRcXslcRM63+EEN7gDsOCxcUgYJTT0oABzd2UFSA6PnmFJVL2OhsMYjOg7MrPTkwxCAnK/EDlb4ZIgJO8+EL3KOKVMBJkJ/ZnwHGOgjWGz3nBENCXXjl63k2VzMBnl0IAkSVJHq//O0Y52U/wdfTM6YXOr8g7yGGsGBi4p3ner74wXeLqQ0g4l6lKBxTUhO6CdOVwwgyN7d0UwXi3HELYSoizXH8CvnxeCgipjYISNgRQ3nWwggLypAKsYXXWLvYXcMcYdK3TzI55obr95qHhcRllFEgMJXw+I6TmbOpWkJ6KQR7NjIN6rSIQSQzvEIS4pgtiNbj1PUstB7MQc3hXgUGGKXXigDps04ShsgrfKANpFbPlSYTk5kughmZcMNuFYRwFKNuCOd2aFoNCGzmRBcFY7cx/I7Vrg3LoxXTc1v4CRpDmNAIxaiH9YCmQoAqobziXpsQMNO3eZUMbJnwJhQvfVdWJ2CbM32qLIWMAgbfdQ1eowmegqBGQVR8DCFJWxDV5GtleuBG86DUctzyYT19YCKD4uvVg0A92LQFBPho5UmxLmEbRnWCnfAOlRpuFgZAqDoBRHGpgQIx2F4DS3IVqoxGHJzTSt+JyVxDEmnOos9PDQZaPMJ5u1V8hVGjlLfn6g6L6oKosRqRY7VEDXYmQISl4G0lKQ3VnJ1X6wq8tEUUjE1MQXpOlWOKkKUBgiKAWnPhbesrjEzNlHQrM4h2DGkhVPUJFwGEtSUz8l6c/N1DPuckgjAOGyCiVhCCJHZsQiQFtu32crUWPQAKgPiWaYHIyMqSZmArd3GNIwyzuRpn5BvVm6M5v3BtrjJ5hx4FxKsmvsLglZhUmFcHVa2IowjC4NMm5pZRPGmApRQVisQevNahR5GEYTKiAYJnNQzgcGzVEks5gh4M4rKt9BNunqMKX0ZM8Bl+NEk0gwD9C74FU/SzGkewDFaeBu8axAl5L1fm53KKXAfiGCAMRn6mCcJAbpBNF8e1G0N0hyCEWVg5plS1/+E+2gois/6sgZ40ibCesjk/xEFEn2dCft4EwlTBmCrjDJVGlCggcfRc0Tzkh4BoymvyIBJZhKmDiNoOw6n/G3ogCC1JpBaYosB2SNpP95G2+L1giLtrsYlXvJwzY7/GF8s9GXN4mXHsC4K2eEc+dmS/ZVPXc3mSZVhpX9cW1LUnfcmCZV8Q0kq5pEs3W3mBSlA0lveMae3qqAaR88bduix0VYt7XxAaAayygOH59DdrXDjApVyr3Mh/qhfKq3lOlWVWVa/7mPkEi+srOuEm5faNvzdlQPlz2ZjeTetEkXB4uYfk7gsCEt15oyj+ZNYULao8tcoVcrivh7Rl22xUKwla27DwMA/ag8lbU/4aEDCHtyuF/Pqg4wlf5ZqhtVUS7KbmfgrVabrOppaMQwiuEF51pGGON80l2IxMavRB6/v9uR/ddlkk3f7G3TpnXAuEftu/KIg/tLYyf0fG1SBcHQyWRtVuTts7maJnVWWZeiC8tsDB/6iz4sKq04Tatkl5ma4xcnDzRKe7LXYMla7FPS0QfhMIkajrrdJXMTdv6CDpgxCrDbrr49VXcHvt6x9QwbeZJdNbhKsOYlymvJZkS6vWJGhzAN1ogmAlL+X5bprVRBMtzK273qFYk5dB2G1mIdreTfrYYymOVRMWr94R0CuQdhNntnUPd0GY5eU94bbUbYLhtjX+Y/29fowNJ7zmepyGtetBMsei9atSe62L1rppbcf5M7UUXQkikaS510MDDbkmpTVLdJhf0OaUP9ZahCusxlVcEY0zbI4b9GD3zK17xMJPaSnx31XHr+RWPAf3PdHaRVLRV5/u/cgZmgVXi6p0Vx9OVSpj19WDtnIsM77HY2+MPDfVdqGdq1cYpuAorNKbqDJm99ggnpiF6EvQIggry7gt1fGtD538vhgAxQlLOGsnzcnWYyy9ahTuAeLW/H4b5Rmbj83aFCuThdPSVYRcJH6usRhau6ulgi5oYaHQae1emfFXBzwwUIkizfNQCB4UX7yl5OHx5qCHFsA6R3EBRq7l7ZU3vVX6xaGPpDJypbiT2nauDPpM0AMXXauUkqrEsB6ywx9sYmQjUfB0G266ayk1SFrXHTCh+MUttoc/yASlupnfMhOqvLpuDSZDZMZDMjvOozSAIjMMUItoJPpunUFmEMzJ7N6uWRVIMmFQDih8ry6LS1Ndbk6GR31uHTcxQvabdN85ze3dr+EGMx6RY6kiMwz4Nl6bioZzG4NrIEzg/M+P/kgV4hhOzYrmdyHcA4LphHT2dwwgMRpO8Cmb3B6AshCmI3TL7v6AAD5kgSEegRQAyAPgk6zqiazjDhmRR9NxfHPDuZkMzm/iOHkCat79n3LIbnI0mkzVmIzKH3cPhLHZbuo8Y2z2EH/MguXGnLwb70Yn4/82icazAPB5awAAAABJRU5ErkJggg==") center/contain no-repeat;vertical-align:middle}
+.brand .logoImg{width:40px;height:43px}
+.card .avatar .logoImg{width:64px;height:68px}
+footer .logoImg{width:20px;height:21px;margin-left:2px}
 h1{text-align:center;font-size:30px;line-height:1.35;margin:22px 0 6px;color:#fff}
 h1 .hl{color:#ffd94d}
 .sub{text-align:center;color:#c9f2ea;margin:0 0 18px;font-size:16px}
@@ -69,7 +71,7 @@ footer{text-align:center;color:#a8ddd2;font-size:13px;margin-top:12px}
 <body>
 <div class="wrap">
   <a class="brand" href="https://www.instagram.com/richtimenews.tw" target="_blank" rel="noopener">
-    <span class="logo">🌍<span class="heart">💗</span></span>富泰新聞網
+    <span class="logoImg" role="img" aria-label="富泰新聞網地球愛心標誌"></span>富泰新聞網
   </a>
   <h1>富泰新聞網為你準備了<br>一份<span class="hl">聖誕驚喜</span> 🎄</h1>
   <p class="sub">有一份溫暖想送給你</p>
@@ -99,7 +101,7 @@ footer{text-align:center;color:#a8ddd2;font-size:13px;margin-top:12px}
   </div>
 
   <section class="card" id="blessingCard">
-    <div class="avatar">🌍💗</div>
+    <div class="avatar"><span class="logoImg" role="img" aria-label="富泰新聞網地球愛心標誌"></span></div>
     <p class="to" id="bTo"></p>
     <p class="msg" id="bMsg"></p>
     <p class="from" id="bFrom"></p>
@@ -124,35 +126,49 @@ footer{text-align:center;color:#a8ddd2;font-size:13px;margin-top:12px}
   </section>
 
   <a class="ig" href="https://www.instagram.com/richtimenews.tw" target="_blank" rel="noopener">📷 追蹤富泰新聞網 @richtimenews.tw</a>
-  <footer>富泰新聞網 · 陪你看見世界的好消息 🌍💗</footer>
+  <footer>富泰新聞網 · 陪你看見世界的好消息 <span class="logoImg" role="img" aria-label="富泰新聞網地球愛心標誌"></span></footer>
 </div>
 
 <script>
-var DEFAULT_BLESSING={from:"富泰新聞網",to:"",msg:"聖誕快樂 🎄\n願你的每一天，\n都充滿好消息與溫暖。"};
-function encodeBlessing(obj){
-  var bytes=new TextEncoder().encode(JSON.stringify(obj));
-  var bin="";bytes.forEach(function(b){bin+=String.fromCharCode(b);});
-  return btoa(bin).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
-}
-function decodeBlessing(s){
+var DEFAULT_BLESSING={from:"富泰新聞網",to:"",msg:"聖誕快樂🎄願你天天有好消息與溫暖。"};
+function b64urlEncode(bytes){var bin="";bytes.forEach(function(b){bin+=String.fromCharCode(b);});return btoa(bin).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");}
+function b64urlDecode(s){var b64=s.replace(/-/g,"+").replace(/_/g,"/");while(b64.length%4)b64+="=";var bin=atob(b64),bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);return bytes;}
+function parseCompact(text){var p=text.split("\u0001");if(p.length<3||!p[2].trim())return null;return{from:p[0].slice(0,30),to:p[1].slice(0,30),msg:p.slice(2).join("\u0001").slice(0,300)};}
+async function encodeBlessing(obj){
+  var bytes=new TextEncoder().encode([obj.from,obj.to,obj.msg].join("\u0001"));
+  var plain="u"+b64urlEncode(bytes);
   try{
-    var b64=s.replace(/-/g,"+").replace(/_/g,"/");
-    while(b64.length%4)b64+="=";
-    var bin=atob(b64),bytes=new Uint8Array(bin.length);
-    for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
-    var obj=JSON.parse(new TextDecoder().decode(bytes));
+    if(typeof CompressionStream==="undefined")return plain;
+    var stream=new Blob([bytes]).stream().pipeThrough(new CompressionStream("deflate-raw"));
+    var buf=await new Response(stream).arrayBuffer();
+    var zipped="z"+b64urlEncode(new Uint8Array(buf));
+    return zipped.length<plain.length?zipped:plain;
+  }catch(e){return plain;}
+}
+async function decodeBlessing(s){
+  try{
+    if(s.charAt(0)==="z"){
+      var stream=new Blob([b64urlDecode(s.slice(1))]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+      return parseCompact(await new Response(stream).text());
+    }
+    if(s.charAt(0)==="u")return parseCompact(new TextDecoder().decode(b64urlDecode(s.slice(1))));
+    var obj=JSON.parse(new TextDecoder().decode(b64urlDecode(s))); /* 舊版 JSON 連結 */
     if(!obj||typeof obj.msg!=="string"||!obj.msg.trim())return null;
     return{from:String(obj.from||"").slice(0,30),to:String(obj.to||"").slice(0,30),msg:String(obj.msg).slice(0,300)};
   }catch(e){return null;}
 }
-function readBlessing(){
-  var m=location.hash.match(/[#&]b=([A-Za-z0-9\-_]+)/);
-  return (m&&decodeBlessing(m[1]))||DEFAULT_BLESSING;
+async function readBlessing(){
+  var m=(location.search+location.hash).match(/[?#&]b=([A-Za-z0-9\-_]+)/); /* ?b= 新版（LINE預覽卡不丟），#b= 舊版相容 */
+  return (m&&await decodeBlessing(m[1]))||DEFAULT_BLESSING;
 }
-var blessing=readBlessing();
-document.getElementById("bTo").textContent=blessing.to?("給 "+blessing.to+" 💌"):"給你 💌";
-document.getElementById("bMsg").textContent=blessing.msg;
-document.getElementById("bFrom").textContent="— "+(blessing.from||"富泰新聞網")+" 🌍💗";
+var blessing=DEFAULT_BLESSING;
+function renderBlessing(){
+  document.getElementById("bTo").textContent=blessing.to?("給 "+blessing.to+" 💌"):"給你 💌";
+  document.getElementById("bMsg").textContent=blessing.msg;
+  document.getElementById("bFrom").textContent="— "+(blessing.from||"富泰新聞網");
+}
+renderBlessing();
+readBlessing().then(function(b){blessing=b;renderBlessing();});
 
 var collected=0,revealed=false;
 var counter=document.getElementById("counter"),hint=document.getElementById("hint");
@@ -181,13 +197,13 @@ document.querySelectorAll(".heartBtn").forEach(function(btn){
     }
   });
 });
-document.getElementById("shareBtn").addEventListener("click",function(){
+document.getElementById("shareBtn").addEventListener("click",async function(){
   var payload={
     from:document.getElementById("inFrom").value.trim()||"富泰新聞網",
     to:document.getElementById("inTo").value.trim(),
     msg:document.getElementById("inMsg").value.trim()||DEFAULT_BLESSING.msg
   };
-  var url=location.href.split("#")[0]+"#b="+encodeBlessing(payload);
+  var url=location.href.split(/[?#]/)[0]+"?b="+await encodeBlessing(payload);
   history.replaceState(null,"",url);
   var text="🎄 富泰新聞網聖誕驚喜\n有一份專屬祝福送給你，點開玩小遊戲就能看到：\n"+url;
   document.getElementById("shareLine").href="https://line.me/R/msg/text/?"+encodeURIComponent(text);
