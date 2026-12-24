@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>富泰新聞網聖誕驚喜</title>
+<meta name="description" content="富泰新聞網為你準備了一份聖誕驚喜">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei",sans-serif;color:#0d4f4a;background:linear-gradient(180deg,#0b6e63 0%,#0e8577 45%,#35b5a3 100%);min-height:100svh}
+.wrap{max-width:480px;margin:0 auto;padding:22px 18px 40px}
+.brand{display:flex;align-items:center;justify-content:center;gap:10px;background:#fff;border-radius:999px;padding:10px 22px;width:fit-content;margin:0 auto;font-weight:800;font-size:22px;letter-spacing:3px;color:#0e8577;box-shadow:0 8px 22px rgba(0,60,55,.3);text-decoration:none}
+.logo{position:relative;font-size:30px;line-height:1}
+.logo .heart{position:absolute;top:-7px;right:-11px;font-size:15px}
+h1{text-align:center;font-size:30px;line-height:1.35;margin:22px 0 6px;color:#fff}
+h1 .hl{color:#ffd94d}
+.sub{text-align:center;color:#c9f2ea;margin:0 0 18px;font-size:16px}
+.hint{text-align:center;background:rgba(4,60,55,.55);border:1.5px solid rgba(255,217,77,.7);color:#fff;border-radius:999px;padding:10px 14px;font-weight:700;font-size:15px;margin-bottom:14px}
+.scene{position:relative;height:430px;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#07332f 0%,#0a4a44 55%,#0e6b60 100%);box-shadow:0 14px 34px rgba(0,40,38,.45)}
+.scene::before{content:"· ✦ · · ✧ · ✦ · · ✧ · ✦ · · ✧ · ✦ ·";position:absolute;inset:12px;color:rgba(255,255,255,.5);font-size:14px;letter-spacing:14px;line-height:2.6;pointer-events:none}
+.moon{position:absolute;top:22px;right:26px;font-size:36px;filter:drop-shadow(0 0 12px #ffe9a8)}
+.counter{position:absolute;top:16px;left:16px;z-index:6;background:rgba(0,0,0,.35);border-radius:999px;padding:7px 14px;font-size:17px;letter-spacing:3px}
+.counter .on{color:#ff7aa8}.counter .off{color:rgba(255,255,255,.35)}
+.ground{position:absolute;left:-10%;right:-10%;bottom:-46px;height:110px;background:#e6f7f3;border-radius:50% 50% 0 0}
+.tree{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);width:230px;height:310px}
+.layer{position:absolute;left:50%;transform:translateX(-50%);width:0;height:0;border-left:solid transparent;border-right:solid transparent}
+.l1{top:26px;border-left-width:58px;border-right-width:58px;border-bottom:100px solid #177a5c}
+.l2{top:100px;border-left-width:84px;border-right-width:84px;border-bottom:122px solid #12684e}
+.l3{top:180px;border-left-width:110px;border-right-width:110px;border-bottom:132px solid #0d5741}
+.trunk{position:absolute;left:50%;bottom:-24px;transform:translateX(-50%);width:30px;height:38px;background:#8a5a3b;border-radius:6px}
+.orn{position:absolute;width:13px;height:13px;border-radius:50%;background:#5d7a72;transition:all .6s}
+.tree.lit .orn{box-shadow:0 0 14px 3px currentColor}
+.tree.lit .o1{background:#ff7aa8;color:#ff7aa8}.tree.lit .o2{background:#ffd94d;color:#ffd94d}
+.tree.lit .o3{background:#8fd0ff;color:#8fd0ff}.tree.lit .o4{background:#ffb3d1;color:#ffb3d1}
+.tree.lit .o5{background:#ffe9a8;color:#ffe9a8}.tree.lit .o6{background:#ff7aa8;color:#ff7aa8}
+.topper{position:absolute;left:50%;top:-14px;transform:translateX(-50%);font-size:34px;opacity:.35;transition:all .6s}
+.tree.lit .topper{opacity:1;filter:drop-shadow(0 0 14px #ffd94d)}
+.heartBtn{position:absolute;z-index:5;width:70px;height:70px;border:none;background:none;font-size:52px;cursor:pointer;filter:drop-shadow(0 0 12px rgba(255,122,168,.8));animation:bob 1.7s ease-in-out infinite;transition:opacity .4s,transform .4s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.heartBtn.got{opacity:0;transform:scale(1.8);pointer-events:none;animation:none}
+.tap{position:absolute;z-index:6;left:24px;bottom:118px;background:#fff;color:#0e8577;font-weight:800;font-size:14px;padding:7px 13px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.25);pointer-events:none}
+.card{display:none;background:#fff;border-radius:24px;padding:22px;margin-top:18px;box-shadow:0 12px 30px rgba(0,50,46,.35);text-align:center}
+.card.show{display:block;animation:pop .5s ease}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
+.card .avatar{font-size:40px}
+.card .to{color:#e2609a;font-weight:800;margin:6px 0 8px}
+.card .msg{font-size:19px;line-height:1.7;margin:0;white-space:pre-wrap;word-break:break-word}
+.card .from{margin:14px 0 0;color:#4d8a82;font-weight:700}
+.form{display:none;background:#fff;border-radius:24px;padding:22px;margin-top:16px;box-shadow:0 12px 30px rgba(0,50,46,.35)}
+.form.show{display:block}
+.form h2{margin:0 0 4px;font-size:20px;color:#0d4f4a}
+.form p{margin:0 0 14px;color:#4d8a82;font-size:14px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px;color:#0d4f4a}
+input,textarea{width:100%;border:2px solid #bfe8df;border-radius:14px;padding:12px 14px;font-size:16px;font-family:inherit;background:#f4fcfa;color:#0d4f4a}
+input:focus,textarea:focus{outline:none;border-color:#0e8577}
+textarea{min-height:92px;resize:vertical}
+#shareBtn{width:100%;margin-top:18px;border:none;border-radius:999px;padding:16px;font-size:18px;font-weight:800;color:#fff;background:linear-gradient(90deg,#0e8577,#35b5a3);cursor:pointer;box-shadow:0 10px 24px rgba(10,110,99,.45)}
+#shareBtn:active{transform:scale(.98)}
+.shareRow{display:none;gap:10px;margin-top:14px}
+.shareRow.show{display:flex}
+.shareRow a{flex:1;text-align:center;text-decoration:none;color:#fff;font-weight:800;padding:14px 4px;border-radius:16px;font-size:16px}
+.line{background:#06c755}.wa{background:#25d366}.fb{background:#1877f2}
+.toast{display:none;text-align:center;margin-top:12px;font-weight:700;color:#0e8577}
+.toast.show{display:block}
+.ig{display:block;text-align:center;margin-top:20px;color:#eafffa;font-weight:700;text-decoration:none;font-size:15px}
+footer{text-align:center;color:#a8ddd2;font-size:13px;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="brand" href="https://www.instagram.com/richtimenews.tw" target="_blank" rel="noopener">
+    <span class="logo">🌍<span class="heart">💗</span></span>富泰新聞網
+  </a>
+  <h1>富泰新聞網為你準備了<br>一份<span class="hl">聖誕驚喜</span> 🎄</h1>
+  <p class="sub">有一份溫暖想送給你</p>
+  <div class="hint" id="hint">💗 點一點飄著的愛心，收集 5 顆點亮聖誕樹</div>
+
+  <div class="scene">
+    <div class="counter" id="counter"></div>
+    <div class="moon">🌙</div>
+    <div class="tree" id="tree">
+      <div class="topper">💛</div>
+      <div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div>
+      <div class="trunk"></div>
+      <span class="orn o1" style="left:96px;top:92px"></span>
+      <span class="orn o2" style="left:64px;top:156px"></span>
+      <span class="orn o3" style="left:142px;top:166px"></span>
+      <span class="orn o4" style="left:46px;top:232px"></span>
+      <span class="orn o5" style="left:112px;top:246px"></span>
+      <span class="orn o6" style="left:170px;top:238px"></span>
+    </div>
+    <div class="ground"></div>
+    <button class="heartBtn" style="left:26px;top:120px" aria-label="收集愛心">💗</button>
+    <button class="heartBtn" style="right:30px;top:96px;animation-delay:.3s" aria-label="收集愛心">💗</button>
+    <button class="heartBtn" style="left:52px;bottom:96px;animation-delay:.6s" aria-label="收集愛心">💗</button>
+    <button class="heartBtn" style="right:44px;bottom:120px;animation-delay:.9s" aria-label="收集愛心">💗</button>
+    <button class="heartBtn" style="left:calc(50% - 35px);top:52px;animation-delay:1.2s" aria-label="收集愛心">💗</button>
+    <div class="tap" id="tapHint">點愛心收集 👆</div>
+  </div>
+
+  <section class="card" id="blessingCard">
+    <div class="avatar">🌍💗</div>
+    <p class="to" id="bTo"></p>
+    <p class="msg" id="bMsg"></p>
+    <p class="from" id="bFrom"></p>
+  </section>
+
+  <section class="form" id="shareForm">
+    <h2>換你送祝福給好朋友 💌</h2>
+    <p>寫下你的署名和祝福，按分享，選好朋友就送出去了。</p>
+    <label for="inFrom">你的署名</label>
+    <input id="inFrom" maxlength="30" value="富泰新聞網">
+    <label for="inTo">送給誰（朋友的名字）</label>
+    <input id="inTo" maxlength="30" placeholder="例如：小美">
+    <label for="inMsg">你的祝福</label>
+    <textarea id="inMsg" maxlength="300" placeholder="例如：聖誕快樂！願你的每一天都充滿好消息與溫暖。"></textarea>
+    <button id="shareBtn">分享給好朋友 💗</button>
+    <div class="toast" id="toast">祝福存好了 💗 點一個，選好朋友就送出去了</div>
+    <div class="shareRow" id="shareRow">
+      <a class="line" id="shareLine" target="_blank" rel="noopener">LINE</a>
+      <a class="wa" id="shareWa" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="fb" id="shareFb" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </section>
+
+  <a class="ig" href="https://www.instagram.com/richtimenews.tw" target="_blank" rel="noopener">📷 追蹤富泰新聞網 @richtimenews.tw</a>
+  <footer>富泰新聞網 · 陪你看見世界的好消息 🌍💗</footer>
+</div>
+
+<script>
+var DEFAULT_BLESSING={from:"富泰新聞網",to:"",msg:"聖誕快樂 🎄\n願你的每一天，\n都充滿好消息與溫暖。"};
+function encodeBlessing(obj){
+  var bytes=new TextEncoder().encode(JSON.stringify(obj));
+  var bin="";bytes.forEach(function(b){bin+=String.fromCharCode(b);});
+  return btoa(bin).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"");
+}
+function decodeBlessing(s){
+  try{
+    var b64=s.replace(/-/g,"+").replace(/_/g,"/");
+    while(b64.length%4)b64+="=";
+    var bin=atob(b64),bytes=new Uint8Array(bin.length);
+    for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+    var obj=JSON.parse(new TextDecoder().decode(bytes));
+    if(!obj||typeof obj.msg!=="string"||!obj.msg.trim())return null;
+    return{from:String(obj.from||"").slice(0,30),to:String(obj.to||"").slice(0,30),msg:String(obj.msg).slice(0,300)};
+  }catch(e){return null;}
+}
+function readBlessing(){
+  var m=location.hash.match(/[#&]b=([A-Za-z0-9\-_]+)/);
+  return (m&&decodeBlessing(m[1]))||DEFAULT_BLESSING;
+}
+var blessing=readBlessing();
+document.getElementById("bTo").textContent=blessing.to?("給 "+blessing.to+" 💌"):"給你 💌";
+document.getElementById("bMsg").textContent=blessing.msg;
+document.getElementById("bFrom").textContent="— "+(blessing.from||"富泰新聞網")+" 🌍💗";
+
+var collected=0,revealed=false;
+var counter=document.getElementById("counter"),hint=document.getElementById("hint");
+function renderCounter(){
+  var html="";
+  for(var i=0;i<5;i++)html+='<span class="'+(i<collected?"on":"off")+'">♥</span>';
+  counter.innerHTML=html;
+}
+renderCounter();
+document.querySelectorAll(".heartBtn").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    if(btn.classList.contains("got"))return;
+    btn.classList.add("got");collected++;renderCounter();
+    document.getElementById("tapHint").style.display="none";
+    if(collected<5){
+      hint.textContent="💗 收集到 "+collected+" 顆了，再 "+(5-collected)+" 顆就點亮聖誕樹";
+    }else if(!revealed){
+      revealed=true;
+      document.getElementById("tree").classList.add("lit");
+      hint.textContent="🎄 聖誕樹點亮了！有一份祝福送給你";
+      setTimeout(function(){
+        document.getElementById("blessingCard").classList.add("show");
+        document.getElementById("shareForm").classList.add("show");
+        document.getElementById("blessingCard").scrollIntoView({behavior:"smooth",block:"center"});
+      },700);
+    }
+  });
+});
+document.getElementById("shareBtn").addEventListener("click",function(){
+  var payload={
+    from:document.getElementById("inFrom").value.trim()||"富泰新聞網",
+    to:document.getElementById("inTo").value.trim(),
+    msg:document.getElementById("inMsg").value.trim()||DEFAULT_BLESSING.msg
+  };
+  var url=location.href.split("#")[0]+"#b="+encodeBlessing(payload);
+  history.replaceState(null,"",url);
+  var text="🎄 富泰新聞網聖誕驚喜\n有一份專屬祝福送給你，點開玩小遊戲就能看到：\n"+url;
+  document.getElementById("shareLine").href="https://line.me/R/msg/text/?"+encodeURIComponent(text);
+  document.getElementById("shareWa").href="https://wa.me/?text="+encodeURIComponent(text);
+  document.getElementById("shareFb").href="https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(url)+"&quote="+encodeURIComponent(text);
+  document.getElementById("toast").classList.add("show");
+  document.getElementById("shareRow").classList.add("show");
+});
+</script>
+</body>
+</html>
